@@ -6,13 +6,12 @@ are implemented. Check the source, tests, and changelog before documenting avail
 
 ## Environment and checks
 
-Use Python 3.11 through 3.14. From the Orbit workspace root, install sibling AI contracts and this
-package's development tools:
+Use Python 3.11 through 3.14. From this repository, install this package's development tools:
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install 'setuptools>=84.1,<85'
-python -m pip install -e ./orbit-ai -e './orbit-ai-serving[dev]'
+python -m pip install -e '.[dev]'
 ```
 
 Run the same checks as CI from `orbit-ai-serving`:

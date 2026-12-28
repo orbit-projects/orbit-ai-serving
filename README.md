@@ -1,18 +1,22 @@
 # Orbit AI Serving
 
-Integration contracts for deploying and operating AI inference workloads.
+Orbit AI Serving is an unimplemented pre-alpha package scaffold.
 
 ## Scope
 
-Define inference endpoint, model routing, batching, concurrency, health, and deployment integration points. Keep vendor serving engines and cloud deployment details in adapters.
+The intended responsibility is integration with AI inference serving systems. The current package
+does not define endpoint, routing, batching, concurrency, health, or deployment contracts and does
+not provide a serving adapter.
 
 ## Architecture
 
-See [the architecture guide](docs/architecture.md) for ownership, contracts, security boundaries, and planned integration points. This package follows Orbit's plugin-first design: contracts stay provider-neutral, optional implementations remain replaceable, and provider credentials are never embedded in source or examples.
+See [the architecture guide](docs/architecture.md) for current implementation status and deferred
+work.
 
 ## Status
 
-This repository is in pre-alpha development. The README and architecture guide define the intended boundary; they do not claim that every listed capability is implemented. Release notes and tests identify the behavior that is available in each version.
+This repository is in pre-alpha development. Its only runtime export is `__version__`; it provides
+no inference-serving behavior and should not be selected as a serving integration.
 
 ## Installation
 
@@ -20,7 +24,7 @@ The package is not currently published to PyPI and targets Python 3.11 through 3
 workspace root, install the local projects in editable mode:
 
 ```bash
-python -m pip install -e ./orbit-ai -e ./orbit-ai-serving
+python -m pip install -e './orbit-ai-serving[dev]'
 ```
 
 ## Development
