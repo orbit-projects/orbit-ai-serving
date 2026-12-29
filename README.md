@@ -20,11 +20,11 @@ no inference-serving behavior and should not be selected as a serving integratio
 
 ## Installation
 
-The package is not currently published to PyPI and targets Python 3.11 through 3.14. From the Orbit
-workspace root, install the local projects in editable mode:
+The development environment supports Python 3.11 through 3.14. This repository has no serving
+runtime to install. To work on the scaffold, install its development extra from this repository:
 
 ```bash
-python -m pip install -e './orbit-ai-serving[dev]'
+python -m pip install -e '.[dev]'
 ```
 
 ## Development
