@@ -6,6 +6,7 @@ All notable changes to `orbit-ai-serving` are documented here.
 
 ### Changed
 
+- Remove workspace-specific development commands and current registry-status wording.
 - Clarified that no serving behavior is implemented and removed unused runtime dependencies and the
   matching CI checkout.
 
